@@ -1,0 +1,56 @@
+:root {
+  --fond: #fbfaf7;
+  --texte: #1d2733;
+  --accent: #0f5e46;
+  --carte: #ffffff;
+  --bordure: #ddd6c8;
+  --note: #fff7e0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; max-width: 860px; padding: 0 1.1rem 3rem;
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--fond); color: var(--texte); line-height: 1.65;
+}
+a { color: var(--accent); }
+.entete-site {
+  display: flex; justify-content: space-between; align-items: baseline;
+  border-bottom: 2px solid var(--accent); padding: 1rem 0 .4rem; flex-wrap: wrap;
+}
+.marque { font-size: 1.25rem; font-weight: bold; margin: 0; }
+.marque a { text-decoration: none; }
+h1 { font-size: 1.9rem; line-height: 1.25; }
+h2 { margin-top: 2.2rem; }
+.mention-affiliation {
+  background: var(--note); border: 1px solid var(--bordure);
+  border-radius: 8px; padding: .8rem 1rem; font-size: .92rem; margin: 1.2rem 0;
+}
+.outil {
+  background: var(--carte); border: 1px solid var(--bordure);
+  border-radius: 10px; padding: 1rem 1.2rem; margin: 1.2rem 0;
+}
+.outil h3 { margin-top: .2rem; }
+.prix { color: #444; }
+.colonnes { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 640px) { .colonnes { grid-template-columns: 1fr; } }
+.colonnes h4 { margin-bottom: .3rem; }
+.colonnes ul { margin-top: 0; padding-left: 1.1rem; }
+.cta {
+  background: #eef6f1; border: 1px solid var(--accent); border-radius: 10px;
+  padding: 1rem 1.2rem; margin: 2rem 0;
+}
+.bouton {
+  display: inline-block; background: var(--accent); color: #fff !important;
+  padding: .6rem 1.1rem; border-radius: 6px; text-decoration: none; font-weight: bold;
+}
+.liste-guides { list-style: none; padding: 0; }
+.liste-guides li {
+  background: var(--carte); border: 1px solid var(--bordure);
+  border-radius: 10px; padding: 1rem 1.2rem; margin: .8rem 0;
+}
+.liste-guides a { font-size: 1.1rem; font-weight: bold; }
+.liste-guides p { margin: .4rem 0 0; }
+.pied-site {
+  border-top: 1px solid var(--bordure); margin-top: 3rem;
+  font-size: .9rem; color: #555;
+}
